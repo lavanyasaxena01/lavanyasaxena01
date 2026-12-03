@@ -49,7 +49,7 @@ class Lavanya:
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🩻 <a href="[https://github.com/lavanyasaxena01/Chest-Xray-IEL-Framewok]">Explainable AI for Chest X-Ray Diagnosis</a></h3>
+      <h3>🩻 <a href="[https://github.com/lavanyasaxena01/ChestXray-IEL-Framework]">Explainable AI for Chest X-Ray Diagnosis</a></h3>
       <p>An Intrinsic Explainable Learning (IEL) framework for chest X-ray diagnosis that combines self-supervised feature learning, a Concept Bottleneck Model, prototype-based reasoning, and Grad-CAM visualizations to make predictions more interpretable.</p>
       <p><b>Reported experimental results:</b> 85.2% accuracy · 85.3% F1-score · 0.91 ROC-AUC</p>
       <img src="https://img.shields.io/badge/Medical_Imaging-0f766e?style=flat-square" alt="Medical Imaging">
@@ -105,7 +105,7 @@ class Lavanya:
       <img src="https://img.shields.io/badge/Visualization-7c3aed?style=flat-square" alt="Visualization">
     </td>
     <td width="33%" valign="top">
-      <h3>💊 <a href="hhttps://github.com/lavanyasaxena01/medsave.ai">MedSave AI</a></h3>
+      <h3>💊 <a href="https//github.com/lavanyasaxena01/medsave.ai">MedSave AI</a></h3>
       <p>An AI-powered healthcare application designed to make medical information more accessible and help users make informed healthcare decisions through intelligent, data-driven insights.</p>
       <img src="https://img.shields.io/badge/Healthcare_AI-0f766e?style=flat-square" alt="Healthcare AI">
       <img src="https://img.shields.io/badge/Artificial_Intelligence-312e81?style=flat-square" alt="Artificial Intelligence">
